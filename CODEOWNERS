@@ -1,0 +1,4 @@
+# Core functionality
+/src/app.py @weikeyi
+# Documentation
+*.md @weikeyi

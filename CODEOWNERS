@@ -1,4 +1,7 @@
-# Core functionality
+# Core functionality - changes here should be rare!
 /src/app.py @weikeyi
-# Documentation
-*.md @weikeyi
+/src/backend/database.py @weikeyi
+/src/backend/routers/auth.py @weikeyi
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @weikeyi
